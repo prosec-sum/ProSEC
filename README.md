@@ -170,7 +170,7 @@ If you find ProSEC useful for your research, please cite:
 
 ```bibtex
 @article{prosec2026,
-  title   = {Prototype-Guided Self-Excluded Contrast Network for Video Summarization},
+  title   = {ProSEC: Prototype-Guided Self-Excluded Contrast Network for Video Summarization},
   author  = {ProSEC Authors},
   journal = {Manuscript under review},
   year    = {2026}
