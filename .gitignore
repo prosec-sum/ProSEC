@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data, weights, and experiment outputs
+data/
+checkpoints/
+results/
+*.pt
+*.pth
+*.h5
+*.npz
+*.log
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
